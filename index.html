@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Bitcoin Fear Dashboard</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#111;
+color:white;
+margin:40px;
+}
+
+h1{
+color:#f7931a;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+}
+
+.stats{
+display:flex;
+gap:40px;
+margin-bottom:40px;
+}
+
+.card{
+background:#1e1e1e;
+padding:20px;
+border-radius:10px;
+width:200px;
+text-align:center;
+}
+
+.table{
+width:100%;
+border-collapse:collapse;
+margin-top:40px;
+}
+
+.table th{
+background:#222;
+padding:10px;
+}
+
+.table td{
+padding:8px;
+border-bottom:1px solid #333;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Bitcoin Extreme Fear Dashboard</h1>
+
+<div class="stats">
+
+<div class="card">
+<h3>Avg Return 7d</h3>
+<h2>{{stats.avg_7}}%</h2>
+</div>
+
+<div class="card">
+<h3>Avg Return 30d</h3>
+<h2>{{stats.avg_30}}%</h2>
+</div>
+
+<div class="card">
+<h3>Avg Return 90d</h3>
+<h2>{{stats.avg_90}}%</h2>
+</div>
+
+</div>
+
+<div>
+
+{{ chart|safe }}
+
+</div>
+
+<h2>Fear Phase Returns</h2>
+
+<div>
+
+{{ table|safe }}
+
+</div>
+
+</div>
+
+</body>
+
+</html>
